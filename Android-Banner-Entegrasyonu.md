@@ -37,4 +37,5 @@ public class RekmobAdScript : MonoBehaviour {
 
 ```
 
-###5) **File** > **Build & Run** yolunu izleyerek projeyi çalıştırabilirsiniz.
+###5) Build Etme 
+**File** > **Build & Run** yolunu izleyerek projeyi çalıştırabilirsiniz.
