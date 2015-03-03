@@ -38,4 +38,4 @@ public class RekmobAdScript : MonoBehaviour {
 ```
 
 ###5) **Build**
-You can run project from **File**  > **Build & Run** after setting package **Bundle Identifier** vs. for Android.
+You can run project from **File**  > **Build & Run** after setting package **Bundle Identifier** etc. for Android.
