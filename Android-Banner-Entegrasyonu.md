@@ -5,8 +5,8 @@ Yeni bir unity projesi oluşturun ve "RekmobUnityPlugin.unitypackage" dosyasın�
 
 ![import package](https://rekmob.s3.amazonaws.com/rekmobWiki/Unity/import-rekmob-plugin.jpg)
 
-###2) Admob için,
-Admob reklamları için **Google play services** projesini **Assets** / **Plugins** / **Android** klasörüne kopyalanız.
+###2) Google Play Services
+**Google play services** projesini **Assets** / **Plugins** / **Android** klasörüne kopyalanız.
 
 ###3) GameObject'i oluşturma
 **GameObject** > **Create Empty** yoluyla bir  GameObject oluşturunuz. Oluşturulan GameObject'i seçip "Add Component" diyerek açılan menüden "New Script" seçeneğini seçip "RekmobAdScript.cs" isminde yeni bir script dosyası oluşturunuz.
