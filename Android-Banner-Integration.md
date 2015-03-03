@@ -5,8 +5,8 @@ Create a new unity project and import "RekmobUnityPlugin.unitypackage" file into
 
 ![import package](https://rekmob.s3.amazonaws.com/rekmobWiki/Unity/import-rekmob-plugin.jpg)
 
-###2) For Admob,
-Copy **Google play services** project to **Assets** / **Plugins** / **Android**  folder for Admob ads.
+###2) Google Play Services
+Copy **Google play services** project to **Assets** / **Plugins** / **Android**  folder.
 
 ###3) Creating GameObject
 Create a new GameObject via **GameObject** > **Create Empty** . Select newly created gameObject and click **Add Component** from gamobject properties menu, create a "New Script" file from popup menu with name "RekmobAdScript.cs"
@@ -37,4 +37,5 @@ public class RekmobAdScript : MonoBehaviour {
 
 ```
 
-###5) You can run project from **File**  > **Build & Run** .
+###5) **Build**
+You can run project from **File**  > **Build & Run** after setting package **Bundle Identifier** vs. for Android.
